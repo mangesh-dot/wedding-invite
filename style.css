@@ -179,9 +179,12 @@ h2 em { color: #a57d48; font-weight: 400; }
     box-shadow: 0 8px 25px rgba(80, 45, 35, 0.07);
 }
 
-.event-icon {
-    color: #b58a50;
-    font-size: 28px;
+.event-icon img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
 }
 
 .event-label {
