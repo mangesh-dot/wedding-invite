@@ -20,15 +20,15 @@ async function openInvitation() {
     openButton.disabled = true;
 
     // Start background music
-    // try {
-    //     await music.play();
+    try {
+        await music.play();
 
-    //     musicLabel.textContent = "Music On";
-    //     musicButton.setAttribute("aria-label", "Pause background music");
+        musicLabel.textContent = "Music On";
+        musicButton.setAttribute("aria-label", "Pause background music");
 
-    // } catch (error) {
-    //     console.log("Music could not start. Visitor can press the music button.");
-    // }
+    } catch (error) {
+        console.log("Music could not start. Visitor can press the music button.");
+    }
 
     // Start curtain and text animations
     openingScreen.classList.add("open");
@@ -163,7 +163,7 @@ window.addEventListener("load", () => {
 });;
 
 // WhatsApp RSVP with a specific phone number
-const phoneNumber = "919760676398"; // Replace with your number (country code + number)
+const phoneNumber = "917985141805"; // Replace with your number (country code + number)
 const invitationMessage = "Yes, I accept the wedding invitation!";
 
 document.getElementById("rsvpButton").href =

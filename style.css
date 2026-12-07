@@ -838,7 +838,7 @@ body.locked {
 .site-footer small { color: #9d7e70; font-size: 9px; letter-spacing: .2em; }
 
 /* Music */
-.music-control { position: fixed; z-index: 10; right: 18px; bottom: 18px; }
+.music-control { position: fixed; z-index: 10; left: 18px; bottom: 18px; }
 .music-control button { display: flex; align-items: center; gap: 9px; padding: 10px 13px; border: 1px solid rgba(215,184,120,.7); border-radius: 30px; background: rgba(43,16,23,.92); color: var(--gold-light); cursor: pointer; box-shadow: 0 5px 18px rgba(0,0,0,.15); }
 .music-icon { color: var(--gold); font-size: 17px; }
 .music-label { font-size: 9px; letter-spacing: .08em; }
