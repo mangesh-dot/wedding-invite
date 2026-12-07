@@ -692,8 +692,8 @@ body.locked {
 .hero-art {
     position: relative;
     width: 100%;
-    max-width: 480px;
-    margin: 30px auto;
+    max-width: 600px;
+    margin: 10px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -724,6 +724,7 @@ body.locked {
     letter-spacing: 2px;
     text-align: center;
 }
+
 @media (max-width: 600px) {
 
     .hero {
@@ -737,43 +738,55 @@ body.locked {
         flex-direction: column;
         width: 100%;
         gap: 15px;
+        padding: 0;
+        margin: 0;
     }
 
     .hero-copy {
-        padding-left: 15px;
-        padding-right: 15px;
+        padding-left: 5px;
+        padding-right: 5px;
     }
 
     .hero-art {
         position: relative;
-        width: 100vw;
-        max-width: none;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 390px;
+        margin: 0 !important;
+        padding: 0 !important;
         left: 50%;
         transform: translateX(-50%);
-        margin: 10px 0;
-        padding: 0;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        height: auto;
+        display: block;
+        overflow: hidden;
+        box-sizing: border-box;
     }
 
-    .wedding-image {
+    .hero-art .wedding-image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        max-width: none !important;
+        height: 100% !important;
+        max-height: none !important;
+        object-fit: cover;
+        object-position: center;
         display: block;
-        width: 100vw;
-        max-width: none;
-        height: auto;
-        max-height: none;
-        object-fit: contain;
+        margin: 0;
         border-radius: 0;
     }
 
     .image-note {
+        position: absolute;
+        bottom: 10px;
+        left: 0;
         width: 100%;
-        margin-top: 12px;
-        text-align: center;
+        margin: 0;
+        text-align: right;
+        z-index: 2;
     }
 }
+
 
 
 .wedding-image.image-missing { width: min(72%, 390px); min-height: 390px; padding: 25px; border: 1px dashed #c5a875; background: rgba(255,255,255,.35); color: var(--muted); text-align: center; object-fit: contain; }
