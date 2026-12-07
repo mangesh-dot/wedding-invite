@@ -726,6 +726,12 @@ body.locked {
 }
 @media (max-width: 600px) {
 
+    .hero {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        overflow: hidden;
+    }
+
     .hero-frame {
         display: flex;
         flex-direction: column;
@@ -733,10 +739,15 @@ body.locked {
         gap: 15px;
     }
 
+    .hero-copy {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
     .hero-art {
         position: relative;
         width: 100vw;
-        max-width: 100vw;
+        max-width: none;
         left: 50%;
         transform: translateX(-50%);
         margin: 10px 0;
@@ -750,7 +761,7 @@ body.locked {
     .wedding-image {
         display: block;
         width: 100vw;
-        max-width: 100vw;
+        max-width: none;
         height: auto;
         max-height: none;
         object-fit: contain;
@@ -758,13 +769,11 @@ body.locked {
     }
 
     .image-note {
+        width: 100%;
         margin-top: 12px;
         text-align: center;
-        width: 100%;
     }
 }
-
-
 
 
 .wedding-image.image-missing { width: min(72%, 390px); min-height: 390px; padding: 25px; border: 1px dashed #c5a875; background: rgba(255,255,255,.35); color: var(--muted); text-align: center; object-fit: contain; }
