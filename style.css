@@ -724,6 +724,45 @@ body.locked {
     letter-spacing: 2px;
     text-align: center;
 }
+@media (max-width: 600px) {
+
+    .hero-frame {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .hero-art {
+        position: relative;
+        width: 100vw;
+        max-width: 100vw;
+        left: 50%;
+        transform: translateX(-50%);
+        margin: 10px 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .wedding-image {
+        display: block;
+        width: 100vw;
+        max-width: 100vw;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+        border-radius: 0;
+    }
+
+    .image-note {
+        margin-top: 12px;
+        text-align: center;
+        width: 100%;
+    }
+}
 
 
 
